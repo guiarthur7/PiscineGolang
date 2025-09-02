@@ -13,10 +13,8 @@ func IsNegative(nb int) {
 func main() {
 	IsNegative(1)
 	z01.PrintRune('\n')
-
 	IsNegative(0)
 	z01.PrintRune('\n')
-
 	IsNegative(-1)
 	z01.PrintRune('\n')
 }
