@@ -9,6 +9,7 @@ func IsNegative(nb int) {
 		z01.PrintRune('F')
 	}
 }
+
 func main() {
 	IsNegative(-1)
 	z01.PrintRune('\n')
