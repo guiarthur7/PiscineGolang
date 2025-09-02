@@ -1,4 +1,4 @@
-package main
+package student
 
 import "github.com/01-edu/z01"
 
@@ -8,13 +8,4 @@ func IsNegative(nb int) {
 	} else {
 		z01.PrintRune('F')
 	}
-}
-
-func main() {
-	IsNegative(-1)
-	z01.PrintRune('\n')
-	IsNegative(0)
-	z01.PrintRune('\n')
-	IsNegative(1)
-	z01.PrintRune('\n')
 }
