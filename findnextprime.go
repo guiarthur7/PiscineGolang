@@ -1,6 +1,4 @@
-package main
-
-import "piscine"
+package piscine
 
 func FindNextPrime(nb int) int {
 	if IsPrime(nb) == true {
