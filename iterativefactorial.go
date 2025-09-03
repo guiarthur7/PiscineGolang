@@ -1,7 +1,7 @@
 package piscine
 
 func IterativeFactorial(nb int) int {
-	if nb < 0 {
+	if nb < 0 or nb > 20 {
 		return 0
 	}
 	if nb == 0 {
@@ -10,6 +10,7 @@ func IterativeFactorial(nb int) int {
 	resultat := 1
 	for i := 1; i <= nb; i++ {
 		resultat *= i
+
 	}
 	return resultat
 }
