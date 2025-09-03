@@ -10,7 +10,6 @@ func IterativeFactorial(nb int) int {
 	resultat := 1
 	for i := 1; i <= nb; i++ {
 		resultat *= i
-
 	}
 	return resultat
 }
