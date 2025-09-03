@@ -8,7 +8,6 @@ func IsPrime(nb int) bool {
 		if nb%i == 0 {
 			return false
 		}
-		return true
-	return true
 	}
+	return true
 }
