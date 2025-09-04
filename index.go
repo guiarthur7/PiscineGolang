@@ -15,4 +15,5 @@ func Index(s, ToFind string) int {
 			return i
 		}
 	}
+	return -1
 }
