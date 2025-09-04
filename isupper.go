@@ -3,7 +3,7 @@ package piscine
 func IsUpper(s string) bool {
 	tab := []s
 	for _, c := range tab {
-		if c <= 122 && c >= 97 {
+		if c <= "z" && c >= "a" {
 			return False
 		}
 	}
