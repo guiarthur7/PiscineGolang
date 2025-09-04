@@ -1,4 +1,4 @@
-package piscine 
+package piscine
 
 func IsNumeric(s string) bool {
 	for _, c := range s {
