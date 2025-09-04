@@ -24,5 +24,4 @@ func PrintNbrInOrder(n int) {
 	for _, digit := range digits {
 		z01.PrintRune(rune('0' + digit))
 	}
-	z01.PrintRune('\n')
 }
