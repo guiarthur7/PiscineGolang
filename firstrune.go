@@ -1,6 +1,6 @@
 package piscine
 
 func FirstRune(s string) rune {
-	tab := []string{rune(s)}
+	tab := []rune(s)
 	return tab[0]
 }
