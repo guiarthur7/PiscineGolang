@@ -1,6 +1,6 @@
 package piscine
 
-func ToUpper(s string) string {
+func ToLower(s string) string {
 	tab := []rune(s)
 	for i, c := range tab {
 		if c >= 'A' && c <= 'Z' {
