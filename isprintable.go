@@ -2,7 +2,7 @@ package piscine
 
 func IsPrintable(s string) bool {
 	for _, c := range s {
-		if c < '!' || rune(c) > 126 {
+		if c < 32 || c > 126 {
 			return false
 		}
 	}
