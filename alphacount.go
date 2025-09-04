@@ -7,4 +7,5 @@ func AlphaCount(s string) int {
 			cpt += 1
 		}
 	}
+	return cpt
 }
