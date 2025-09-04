@@ -1,7 +1,10 @@
 package main
 
-import "piscine"
+import ("piscine" "github.com/01-edu/z01")
 
 func main() {
-	piscine.PrintComb2()
+	z01.PrintRune(piscine.FirstRune("Hello!"))
+	z01.PrintRune(piscine.FirstRune("Salut!"))
+	z01.PrintRune(piscine.FirstRune("Ola!"))
+	z01.PrintRune('\n')
 }
