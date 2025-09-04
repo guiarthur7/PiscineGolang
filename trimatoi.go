@@ -13,5 +13,5 @@ func TrimAtoi(s string) int {
 			res = 10*res + int(c-'0')
 		}
 	}
-	return res*signe
+	return res * signe
 }
