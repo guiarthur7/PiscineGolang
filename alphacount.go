@@ -2,7 +2,7 @@ package piscine
 
 import "github.com/01-edu/z01.PrintRune"
 
-func AlphaCount (s string) int {
+func AlphaCount(s string) int {
 	ch := []rune(s)
 	cpt := 0
 	for _, i := range ch {
