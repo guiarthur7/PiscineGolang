@@ -8,7 +8,7 @@ func Compare(a, b string) int {
 	if longa == longb {
 		return 0
 	}
-	if longa > longb {
+	if longa < longb {
 		return -1
 	} else {
 		return 1
