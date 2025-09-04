@@ -2,7 +2,7 @@ package piscine
 
 func IsLower(s string) bool {
 	for _, c := range s {
-		if c < 'Z' || c > 'A' {
+		if c > 'z' || c < 'a' {
 			return false
 		}
 	}
