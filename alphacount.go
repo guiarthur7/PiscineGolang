@@ -7,7 +7,7 @@ func AlphaCount (s string) int {
 	cpt := 0
 	for _, i := range ch {
 		if ch >= 65 && ch <= 90 || ch >= 97 && ch <= 122 {
-			cpt +=1
+			cpt += 1
 		}
 	}
 }
