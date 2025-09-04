@@ -5,6 +5,6 @@ func NRune(s string, n int) rune {
 	if len(tab)-1 < n {
 		return 0
 	} else {
-		return tab[n-1]
+		return string(tab[n-1])
 	}
 }
