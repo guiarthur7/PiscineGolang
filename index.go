@@ -5,7 +5,7 @@ func Index(s, ToFind string) int {
 	long_t := len(ToFind)
 
 	if long_t == 0 {
-		return 0 
+		return 0
 	}
 	if long_t > long_s {
 		return -1
