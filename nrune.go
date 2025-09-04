@@ -2,9 +2,9 @@ package piscine
 
 func NRune(s string, n int) rune {
 	tab := []rune(s)
-	if len(tab)-1 < n {
+	if len(tab) < n | n <= 0 {
 		return 0
 	} else {
-		return string(tab[n-1])
+		return tab[n-1]
 	}
 }
