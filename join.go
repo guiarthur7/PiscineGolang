@@ -6,7 +6,7 @@ func Join(strs []string, sep string) string {
 		if i == len(strs) - 1 {
 			res += strs[i]
 		} else {
-		res += strs[i] + sep 
+		res += strs[i] + sep
 		}
 	}
 	return res
