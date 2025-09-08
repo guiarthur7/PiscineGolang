@@ -5,12 +5,16 @@ func SplitWhiteSpaces(s string) []string {
 	mot := ""
 	for _, c := range s {
 		if c == ' ' {
-			tab = append(tab, mot)
-			mot = ""
+			if mot != "" {
+				tab = append(tab, mot)
+				mot = ""
+			}
 		} else {
 			mot += string(c)
 		}
 	}
-	tab = append(tab, mot)
+	if mot != "" {
+		tab = append(tab, mot)
+	}
 	return tab
 }
