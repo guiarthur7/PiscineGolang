@@ -8,7 +8,7 @@ func MakeRange(min, max int) []int {
 	cpt := 0
 	for i := min; i < max; i++ {
 		tab[cpt] = i
-		cpt +=1
+		cpt += 1
 	}
 	return tab
 }
