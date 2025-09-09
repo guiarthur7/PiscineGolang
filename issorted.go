@@ -4,14 +4,14 @@ func IsSorted(f func(a, b int) int, a []int) bool {
 	if len(a) < 2 {
 		return true
 	}
-	a := true
+	c := true
 	for i := 0; i < len(a); i++ {
-		if f(tab[i], tab[i+1]) > 0 {
-			a = true
+		if f(a[i], a[i+1]) > 0 {
+			c = true
 		}
-		if f(tab[i], tab[i+1]) < 0 {
-			a = false
+		if f(a[i], a[i+1]) < 0 {
+			c = false
 		}
 	}
-	return a
+	return c
 }
