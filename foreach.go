@@ -1,6 +1,6 @@
 package piscine
 
-func ForEac(f func(int), a []int){
+func ForEach(f func(int), a []int){
 	for i:=0; i<len(a); i++ {
 		return f(a[i])
 	}
