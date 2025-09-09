@@ -2,16 +2,14 @@ package piscine
 
 func Split(s, sep string) []string {
 	var result []string
-	word := ""
-
+	mot := ""
 	for i := 0; i < len(s); i++ {
-		if string(s[i]) == sep {
-			result = append(result, word)
-			word = ""
-		} else {
-			word += string(s[i])
+		mot += string(s[i])
+		if mot == sep {
+			result = append(result, mot)
+			mot = ""
 		}
 	}
-	result = append(result, word)
+	result = append(result, mot)
 	return result
 }
