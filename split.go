@@ -12,7 +12,7 @@ func Split(s, sep string) []string {
 			mot += string(s[i])
 		}
 	}
-	for x := len(s)-len(sep); x < len(s); x++ {
+	for x := len(s) - len(sep); x < len(s); x++ {
 		mot += string(s[x])
 	}
 	result = append(result, mot)
