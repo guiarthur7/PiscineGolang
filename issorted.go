@@ -8,7 +8,8 @@ func IsSorted(f func(a, b int) int, a []int) bool {
 	for i := 0; i < len(a); i++ {
 		if f(tab[i], tab[i+1]) > 0 {
 			a = true
-		} else {
+		}
+		if f(tab[i], tab[i+1]) < 0 {
 			a = false
 		}
 	}
