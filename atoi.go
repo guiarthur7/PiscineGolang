@@ -17,11 +17,8 @@ func Atoi(s string) int {
 		signe = 1
 		s = s[1:]
 	}
-	if len(s) == 0 {
-		return 0
-	}
 	for _, r := range s {
-		if !(r >= '0' && r <= '9') {
+		if !(r >= '0' && r <= '9') || len(s) == 0 {
 			res = 0
 			break
 		}
