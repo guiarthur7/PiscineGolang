@@ -6,6 +6,6 @@ import (
 )
 
 func main() {
-	s := "HelloHAhowHAareHAyou?"
-	fmt.Printf("%#v\n", piscine.Split(s, "HA"))
+	l := piscine.StrLen("U B r8kU AiNjZjQ2RWj5Dy4ap")
+	fmt.Println(l)
 }
