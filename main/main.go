@@ -6,6 +6,7 @@ import (
 )
 
 func main() {
-	l := piscine.StrLen("U B r8kU AiNjZjQ2RWj5Dy4ap")
-	fmt.Println(l)
+	s := "Hello World!"
+	s = piscine.StrRev(s)
+	fmt.Println(s)
 }
