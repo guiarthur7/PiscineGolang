@@ -2,8 +2,8 @@ package piscine
 
 func StrLen(s string) int {
 	cpt := 0
-	for i := 0; i < len(s); i++ {
-		cpt += 1
+	for range s {
+		cpt ++
 	}
 	return cpt
 }
