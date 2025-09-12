@@ -3,7 +3,7 @@ package piscine
 func Atoi(s string) int {
 	res := 0
 	signe := 1
-	if s[0] == '-' && len(s) > 0 {
+	if len(s) > 0 && s[0] == '-' {
 		signe = -1
 		s = s[1:]
 		if len(s) > 0 && s[0] == '+' {
