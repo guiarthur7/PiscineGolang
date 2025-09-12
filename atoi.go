@@ -6,7 +6,7 @@ func Atoi(s string) int {
 	if len(s) == 0 {
 		return 0
 	}
-	if s[0] == '-' {
+	if s[0] == '-' && len(s) > 0 {
 		signe = -1
 		s = s[1:]
 	}
