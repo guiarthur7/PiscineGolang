@@ -1,6 +1,6 @@
 package piscine
 
-func Sag(a *int, b *int) {
+func Swap(a *int, b *int) {
 	c := *a
 	d := *b
 	*a = c
