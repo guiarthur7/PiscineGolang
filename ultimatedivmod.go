@@ -1,6 +1,8 @@
 package piscine
 
 func UltimateDivMod(a *int, b *int) {
-	*b = a / b
-	*b = a % b
+	*div = a / b
+	*mod = a % b
+	*a = div
+	*b = mod
 }
