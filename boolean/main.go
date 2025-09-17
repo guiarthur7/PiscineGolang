@@ -13,8 +13,8 @@ func printStr(s string) {
 	z01.PrintRune('\n')
 }
 
-func isEven(nbr int) boolean {
-	if os.Args[1] == 1 {
+func isEven(nbr int) bool {
+	if nbr == 1 {
 		return true
 	} else {
 		return false
@@ -22,7 +22,7 @@ func isEven(nbr int) boolean {
 }
 
 func main() {
-	if isEven(len(os.Args)) == 1 {
+	if isEven(len(os.Args)) == true {
 		printStr("I have an even number of arguments")
 	} else {
 		printStr("I have an odd number of arguments")
