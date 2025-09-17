@@ -1,7 +1,0 @@
-package piscine
-
-import "github.gom/01-edu/z01"
-
-func PrintComb2() {
-	for i1
-}
