@@ -14,7 +14,7 @@ func PrintStr(s string) {
 }
 
 func main() {
-	for i := len(os.Args); i > 1; i-- {
+	for i := len(os.Args) - 1; i >= 1; i-- {
 		PrintStr(os.Args[i])
 	}
 }
