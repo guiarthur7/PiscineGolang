@@ -7,8 +7,17 @@ import (
 )
 
 func main() {
-	for _, r := range os.Args[0] {
-		z01.PrintRune(r)
+	a := os.Args[0]
+	dernierslash := 0
+	for i, c := range a {
+		if c == '/' {
+			dernierslash = i
+		}
+	}
+	for i, r := range a {
+		if i > dernierslash {
+			z01.PrintRune(r)
+		}
 	}
 	z01.PrintRune('\n')
 }
